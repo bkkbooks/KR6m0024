@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6m0024/v1
+canonical_location: https://kanripo.org/bkk/KR6m0024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6m0024_001.yaml, hash: 'sha256:625b9631f8e4aeb582a41af3d93df1eaff5be142fd3ecb18ef98eaaec9271adc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6m0024_001.markers.yaml, hash: 'sha256:a9d9986df65bef0f4e1f15385147ca4c8a14a59784979a007ca708d461e69dbf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3586
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0024_T_001-0266b27.h.1
+    span:
+    - body
+    - 0
+    - 3586
+  label: 掌珍量噵
+  type: section
+  level: 2
+metadata:
+  title: 掌珍量噵
+  identifiers:
+    krp: KR6m0024
+    canon: T
+    vol: '65'
+    'no': '2258'
+  tags:
+    kr-categories: KR6m
+  source:
+    repository: tls-texts
+    path: data/tls/KR6m0024.xml
+  edition:
+    short: bkk
+hash: sha256:bfe85192cda1cd1e5f9afa42045aa11714f8b3010c6fa59448b9839e013e1316
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
